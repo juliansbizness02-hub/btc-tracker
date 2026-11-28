@@ -15,11 +15,7 @@
     "value": 9.906622582550897,
     "unrealized_pnl": -0.0933774174491031
   },
-  "working_stop": {
-    "price": 57634.15,
-    "display": "$57,634.15",
-    "t": 1795829098
-  },
+  "working_stop": null,
   "trades": [
     {
       "t": 1795829072,
@@ -40,22 +36,22 @@
       "pnl_display": "\u2014"
     },
     {
-      "t": 1795829098,
-      "time": "Nov 27, 2026, 5:24:58 PM PT",
+      "t": 1795831643,
+      "time": "Nov 27, 2026, 6:07:23 PM PT",
       "side": "sell",
-      "action": "Stop sell",
-      "kind": "stop",
-      "marker": "stop_working",
-      "price": 57634.15,
-      "fill_price": null,
-      "fill_display": "\u2014",
+      "action": "Sell",
+      "kind": "sell",
+      "marker": "sell",
+      "price": 59559.51,
+      "fill_price": 59559.51,
+      "fill_display": "$59,559.51",
       "qty": 0.00016483,
       "qty_display": "0.00016483 BTC",
-      "amount": null,
-      "amount_display": "\u2014",
-      "stop_price": 57634.15,
-      "state": "working",
-      "pnl_display": "\u2014"
+      "amount": 9.81,
+      "amount_display": "$9.81",
+      "stop_price": null,
+      "state": "filled",
+      "pnl_display": "-$0.18"
     }
   ]
 }
