@@ -1,0 +1,61 @@
+{
+  "last_updated": "Nov 27, 2026, 5:36:44 PM PT",
+  "pnl": {
+    "realized": 0.0,
+    "unrealized": -0.0933774174491031,
+    "total": -0.0933774174491031,
+    "starting_balance": 100.0,
+    "current_value": 99.9066225825509,
+    "display": "-$0.09"
+  },
+  "position": {
+    "symbol": "BTC-USD",
+    "qty": 0.00016483,
+    "avg_cost": 60667.5218536,
+    "value": 9.906622582550897,
+    "unrealized_pnl": -0.0933774174491031
+  },
+  "working_stop": {
+    "price": 57634.15,
+    "display": "$57,634.15",
+    "t": 1795829098
+  },
+  "trades": [
+    {
+      "t": 1795829072,
+      "time": "Nov 27, 2026, 5:24:32 PM PT",
+      "side": "buy",
+      "action": "Buy",
+      "kind": "buy",
+      "marker": "buy",
+      "price": 60667.5218536,
+      "fill_price": 60667.5218536,
+      "fill_display": "$60,667.52",
+      "qty": 0.00016483,
+      "qty_display": "0.00016483 BTC",
+      "amount": 10.0,
+      "amount_display": "$10.00",
+      "stop_price": null,
+      "state": "filled",
+      "pnl_display": "\u2014"
+    },
+    {
+      "t": 1795829098,
+      "time": "Nov 27, 2026, 5:24:58 PM PT",
+      "side": "sell",
+      "action": "Stop sell",
+      "kind": "stop",
+      "marker": "stop_working",
+      "price": 57634.15,
+      "fill_price": null,
+      "fill_display": "\u2014",
+      "qty": 0.00016483,
+      "qty_display": "0.00016483 BTC",
+      "amount": null,
+      "amount_display": "\u2014",
+      "stop_price": 57634.15,
+      "state": "working",
+      "pnl_display": "\u2014"
+    }
+  ]
+}
